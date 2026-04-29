@@ -1,0 +1,37 @@
+body{
+    background-color: rgb(153, 182, 208);
+}
+.head{
+    background-color: rgb(234, 156, 156);
+    text-align: center;
+}
+.masterdiv{
+    height: 400px;
+    width:350px;
+    background-color:#ffff;
+    margin:auto;
+    border-radius: 25px;
+     gap: 70px;
+}
+#additon,#subtraction,#reset{
+    background-color: rgb(244, 214, 139);
+    height: fit-content;
+    width: fit-content;
+    margin: 35px;
+    margin-top: 100px;
+    border-color: 15px,black;
+}
+
+#additon,#subtraction,#reset:hover{
+     background-color: rgb(216, 184, 102);
+     cursor: pointer;
+}
+
+#additon,#subtraction,#reset:active{
+ background-color: rgb(205, 151, 14);
+}
+
+#show,#rounds{
+    text-align: center;
+    font-size: 45px;
+}
